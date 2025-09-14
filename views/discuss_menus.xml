@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Parent menu under Discuss -->
+    <menuitem id="menu_discuss_integration_root"
+              name="Integration"
+              parent="mail.menu_root_discuss" />
+
+    <!-- Return to Discuss Inbox (at top of menu) -->
+    <menuitem id="menu_discuss_back_to_inbox"
+              name="Back to Inbox"
+              parent="menu_discuss_integration_root"
+              sequence="2"
+              action="mail.action_discuss"/>
+
+    <menuitem id="menu_discuss_back_to_inbox"
+              name="Inbox"
+              parent="mail.menu_root_discuss"
+              sequence="1"
+              action="mail.action_discuss"/>
+
+    <!-- ================= PROJECT ================= -->
+    <menuitem id="menu_discuss_project_root"
+              name="Project"
+              parent="menu_discuss_integration_root"
+              sequence="10" />
+
+    <menuitem id="menu_discuss_project_projects"
+              name="Projects"
+              parent="menu_discuss_project_root"
+              action="project.open_view_project_all"/>
+
+    <menuitem id="menu_discuss_project_my_tasks"
+              name="My Tasks"
+              parent="menu_discuss_project_root"
+              action="project.action_view_my_task"/>
+
+    <menuitem id="menu_discuss_project_all_tasks"
+              name="All Tasks"
+              parent="menu_discuss_project_root"
+              action="project.action_view_all_task"/>
+
+    <menuitem id="menu_discuss_project_timesheet"
+              name="Timesheet"
+              parent="menu_discuss_project_root"
+              action="hr_timesheet.timesheet_action_all"/>
+
+    <!-- ================= CRM ================= -->
+    <menuitem id="menu_discuss_crm_root"
+              name="CRM"
+              parent="menu_discuss_integration_root"
+              sequence="20" />
+
+    <menuitem id="menu_discuss_crm_pipeline"
+              name="Pipeline"
+              parent="menu_discuss_crm_root"
+              action="crm.crm_lead_action_pipeline"/>
+
+    <menuitem id="menu_discuss_crm_leads"
+              name="Leads"
+              parent="menu_discuss_crm_root"
+              action="crm.crm_lead_all_leads"/>
+
+    <!-- ================= TASK MANAGEMENT (Custom) ================= -->
+    <menuitem id="menu_discuss_taskmgmt_root"
+              name="Task Management"
+              parent="menu_discuss_integration_root"
+              sequence="30" />
+
+    <menuitem id="menu_discuss_taskmgmt_my_tasks"
+              name="My Tasks"
+              parent="menu_discuss_taskmgmt_root"
+              action="task_management.action_my_tasks"/>
+
+    <menuitem id="menu_discuss_taskmgmt_team_tasks"
+              name="Team Tasks"
+              parent="menu_discuss_taskmgmt_root"
+              action="task_management.action_team_tasks"/>
+
+    <menuitem id="menu_discuss_taskmgmt_all_tasks"
+              name="All Tasks"
+              parent="menu_discuss_taskmgmt_root"
+              action="task_management.action_all_tasks"/>
+</odoo>
